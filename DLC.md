@@ -1,0 +1,30 @@
+### Analyseren
+
+***
+
+In de analysefase heb ik geïnventariseerd wat er moest gebeuren om deze taak uit te voeren. Voordat ik ben begonnen met het ontwikkelen van deze leertaak hebben we samen in een groepje met de opdrachtgever een meeting gehouden om grip te krijgen op de opdracht. Hierna heb ik een debriefing geschreven aan de opdrachtgever en heb ik een todo lijst gemaakt, zodat ik een overzicht kreeg voor aankomende taken die uitgevoerd moeten worden.
+
+* [Check hier mijn debriefing](https://oval-ice-1bd.notion.site/Debriefing-Buurtcampus-Oost-fd863270309749808d8df7ad1950ad2b)
+
+Vervolgens heb ik de leertaak geforkt en gecloned naar mijn systeem en heb ik Node en de bijbehorende packages geïnstalleerd voor het installeren van mijn ontwikkelomgeving. 
+
+### Ontwerpen
+
+***
+
+Ik ben begonnen met het schetsen van een desktop en mobile versie om een idee voor mezelf te realiseren. Zie hieronder de schetsen.
+
+* **Desktop-versie**
+
+
+![plantswap-desktop-schets](https://user-images.githubusercontent.com/112861375/223757523-2eea9727-1bdd-404d-a83e-c3eb37b48eb7.png)
+
+
+* **Mobile-versie**
+
+![plantswap-mobile-schets](https://user-images.githubusercontent.com/112861375/223757537-4ac19d0c-c897-4d58-a115-228f6ee2066f.png)
+
+
+Vervolgens heb ik in Figma mijn schetsen uitgewerkt, om een digitaal overzicht te krijgen welke stappen ik moet maken voor de bouwfase. Zie hier de link naar mijn Figma schets: 
+
+https://www.figma.com/file/VIHvJEtTZJyOjXpAzeksh7/Buurtcampus-Oost%2FPlantSwap?node-id=0%3A1&t=wbDxAUzLqt5vkrqI-1
