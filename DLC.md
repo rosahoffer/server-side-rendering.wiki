@@ -2,7 +2,12 @@
 
 ***
 
-In de analysefase heb ik geïnventariseerd wat er moest gebeuren om deze taak uit te voeren. Voordat ik ben begonnen met het ontwikkelen van deze leertaak hebben we samen in een groepje met de opdrachtgever een meeting gehouden om grip te krijgen op de opdracht. Hierna heb ik een debriefing geschreven aan de opdrachtgever en heb ik een todo lijst gemaakt, zodat ik een overzicht kreeg voor aankomende taken die uitgevoerd moeten worden.
+In de analysefase heb ik geïnventariseerd wat er moest gebeuren om deze taak uit te voeren. Voordat ik ben begonnen met het ontwikkelen van deze leertaak hebben we samen in een groepje met de opdrachtgever een meeting gehouden om grip te krijgen op de opdracht. Hier hebbben we samen besproken wat de opdrachtgever goed en bruikbaar vond. Dit hebben we verwerkt in een miro board.
+
+![image](https://user-images.githubusercontent.com/112861375/225880172-0473e339-3a91-41af-b5be-ac855e8fd8b6.png)
+
+
+Hierna heb ik een debriefing geschreven aan de opdrachtgever en heb ik een todo lijst gemaakt, zodat ik een overzicht kreeg voor aankomende taken die uitgevoerd moeten worden.
 
 * [Check hier mijn debriefing](https://oval-ice-1bd.notion.site/Debriefing-Buurtcampus-Oost-fd863270309749808d8df7ad1950ad2b)
 
