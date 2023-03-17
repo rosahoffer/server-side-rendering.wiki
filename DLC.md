@@ -78,6 +78,9 @@ app.get('/index2', async function (req, res) {
 
 ***
 
+Voor het integreren heb ik mijn website gecommit en gepusht naar GitHub. Vervolgens heb ik een account gemaakt op het online-platform cyclic.sh. Hier heb ik mijn repository geconnect om mijn website te publiceren. Hierna heb ik mijn website geopend in de browser en gecheckt of alles werkt. Daarna heb ik deze url geplakt in mijn repositroy op GitHub.
+
+
 
 ### Testen
 
