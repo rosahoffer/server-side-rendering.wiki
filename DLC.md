@@ -33,3 +33,24 @@ Ik ben begonnen met het schetsen van een desktop en mobile versie om een idee vo
 Vervolgens heb ik in Figma mijn schetsen uitgewerkt, om een digitaal overzicht te krijgen welke stappen ik moet maken voor de bouwfase. Zie hier de link naar mijn Figma schets: 
 
 https://www.figma.com/file/VIHvJEtTZJyOjXpAzeksh7/Buurtcampus-Oost%2FPlantSwap?node-id=0%3A1&t=wbDxAUzLqt5vkrqI-1
+
+### Bouwen
+
+***
+
+Voor het laten tonen van de stekjes in mijn website heb ik een forEach gebruikt. Dit ziet er als volgt uit:
+
+```html
+
+<% stekjes.forEach(stekje => { %>
+  <div>
+    <div class="image-plant-wrapper">
+      <img class="image-plant" src="<%= stekje.fotos[0].original%>" width="<%= 
+      stekje.fotos[0].width%>" height="<%= stekje.fotos[0].height%>" loading="lazy">
+    </div>
+    <h4> <%= stekje.naam %> </h4>
+    <p> <%= stekje.aanmelddatum %> </p>
+  </div>
+<% }) %>
+
+```
