@@ -54,3 +54,23 @@ Voor het laten tonen van de stekjes in mijn website heb ik een forEach gebruikt.
 <% }) %>
 
 ```
+
+Verder wou ik graag op de homepage 3 stekjes laten zien en op de detailpage alle stekjes. Ik had geen idee hoe dit moest en hiervoor heb ik hulp gevraagd bij Krijn. Krijn vertelde dat we de link van de API gingen aanpassen met first of 3. Hierdoor kon ik 3 stekjes laten zien inplaats van allemaal. Krijn heeft me geholpen hoe ik dit moest verwerken in mijn index.js. Dit zag er als volgt uit:
+
+```js
+// Maak een route voor de index
+app.get('/', async function (req, res) {
+  const url = ('https://api.buurtcampus-oost.fdnd.nl/api/v1/stekjes?first=3')
+  const data = await fetch (url).then ((response)=> response.json())  
+  res.render('index', data)
+})
+
+// Route voor index 2
+app.get('/index2', async function (req, res) {
+  const url = ('https://api.buurtcampus-oost.fdnd.nl/api/v1/stekjes')
+  const data = await fetch (url).then ((response)=> response.json()) 
+  res.render('index2', data)
+})
+
+```
+
